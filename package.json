@@ -1,0 +1,32 @@
+{
+  "name": "sableradio",
+  "version": "1.4.0",
+  "description": "Sable Radio - Lossless FLAC internet radio",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Matt",
+  "license": "ISC",
+  "volumio_info": {
+    "prettyName": "Sable Radio",
+    "icon": "fa-broadcast-tower",
+    "plugin_type": "music_service",
+    "architectures": [
+      "amd64",
+      "armhf"
+    ],
+    "os": [
+      "bookworm"
+    ],
+    "details": "Sable Radio is a self-hosted internet radio station streaming in lossless FLAC quality, with an MP3 fallback for lower-bandwidth listening.",
+    "changelog": "1.4.0 auto-reconnect when the stream connection drops (e.g. server restarts); 1.3.0 switch to public https://sableradio.uk stream/API so it works off-LAN; 1.2.0 fix metadata reverting to placeholder by syncing queue item + state machine timers; 1.1.0 live now-playing track metadata from AzuraCast; 1.0.0 initial release"
+  },
+  "engines": {
+    "node": ">=20",
+    "volumio": ">=4"
+  },
+  "dependencies": {
+    "kew": "0.7.0"
+  }
+}
