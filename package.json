@@ -24,7 +24,8 @@
   },
   "engines": {
     "node": ">=20",
-    "volumio": ">=4"
+    "volumio": ">=4",
+    "v-conf": "^1.4.0"
   },
   "dependencies": {
     "kew": "0.7.0"
